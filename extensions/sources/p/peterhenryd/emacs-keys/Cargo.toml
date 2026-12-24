@@ -3,7 +3,7 @@ name = "emacs-keys"
 version = "1.0.0"
 edition = "2024"
 description = "Emacs’s Control and Option keys for moving and deleting, as every Mac text field has them"
-authors = ["Peter Deverdžić"]
+authors = ["Peter D."]
 publish = false
 
 # What OpenEdit shows it as.

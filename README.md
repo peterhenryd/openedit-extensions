@@ -81,6 +81,13 @@ In its folder, `cargo test` runs its tests on your computer, and
 4. Open a pull request, with the source, the package and the entry
    together.
 
+Authors are named by first name and last initial, `Peter D.`, in the
+catalog and in packages alike: never a full name. `pack.py` shortens the
+name from `Cargo.toml` as it packs, and `--check` holds the catalog to it.
+
+An entry with `verified = true` has had its source read by those who keep
+this catalog, and OpenEdit shows it with a Verified badge.
+
 OpenEdit installs a package only if it hashes to its entry's `sha256`, so
 an update is a new package and a new hash, together. A package holds only
 WebAssembly, which runs sandboxed; OpenEdit compiles it once installed.

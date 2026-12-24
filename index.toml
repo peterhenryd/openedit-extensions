@@ -9,31 +9,34 @@
 # id = "ZebraMan17/time"                 # username/name: time@ZebraMan17.oext
 # name = "Time"
 # version = "1.0.0"
-# author = "Zebra Man"
+# author = "Zebra M."                     # first name, last initial
 # description = "Inserts the time"
 # package = "extensions/packages/z/ZebraMan17/time.oext"
 # sha256 = "…"
 # icon = "extensions/sources/z/ZebraMan17/time/icon.png"   # optional
 # homepage = "https://example.com"       # optional
+# verified = true                        # optional: its source has been read
 
 [[extension]]
 id = "peterhenryd/emacs-keys"
 name = "Emacs Keys"
 version = "1.0.0"
-author = "Peter Deverdžić"
+author = "Peter D."
 description = "Emacs’s Control and Option keys for moving and deleting, as every Mac text field has them"
 package = "extensions/packages/p/peterhenryd/emacs-keys.oext"
-sha256 = "b09612d449134cef491e76a9822224365d24e50eed9224409c62e53fbcd5f341"
+sha256 = "229d62adc9007674a17930c2236e9915dab64f455d283245974a13a2f8e53eaf"
 icon = "extensions/sources/p/peterhenryd/emacs-keys/icon.png"
 homepage = "https://github.com/peterhenryd/openedit-extensions/tree/main/extensions/sources/p/peterhenryd/emacs-keys"
+verified = true
 
 [[extension]]
 id = "peterhenryd/markdown-lists"
 name = "Markdown Lists"
 version = "1.0.0"
-author = "Peter Deverdžić"
+author = "Peter D."
 description = "Continues lists as you press Enter in Markdown: bullets, numbers and to-do boxes"
 package = "extensions/packages/p/peterhenryd/markdown-lists.oext"
-sha256 = "50e89a4294cc26a8ea39e8ec253b365d328647e3a71005c37908aba2a4ab2282"
+sha256 = "830fc1ef63065ef9e6bec2cb128b991d9e09288784945d08d3ea3e1aae8138fc"
 icon = "extensions/sources/p/peterhenryd/markdown-lists/icon.png"
 homepage = "https://github.com/peterhenryd/openedit-extensions/tree/main/extensions/sources/p/peterhenryd/markdown-lists"
+verified = true

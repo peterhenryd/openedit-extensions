@@ -74,6 +74,14 @@ def id_problem(id: str) -> str | None:
     return None
 
 
+def short_name(name: str) -> str:
+    """A name as OpenEdit shows it: first name and last initial, "Zebra M."."""
+    words = re.sub(r"<.*>", "", name).split()
+    if len(words) < 2:
+        return " ".join(words)
+    return f"{words[0]} {words[-1][0].upper()}."
+
+
 def oext() -> list[str]:
     """How to run oext: installed, or from OpenEdit's repository."""
     if shutil.which("oext"):
@@ -111,8 +119,8 @@ def pack(id: str) -> None:
     if "description" in package:
         command += ["--description", package["description"]]
     if package.get("authors"):
-        # "Name <email>": the name.
-        command += ["--author", re.sub(r"\s*<.*>$", "", package["authors"][0])]
+        # First name and last initial, never a full name or an email.
+        command += ["--author", short_name(package["authors"][0])]
     icon = source / "icon.png"
     if icon.exists():
         command += ["--icon", str(icon)]
@@ -212,6 +220,11 @@ def check() -> None:
             wrong.append(f"{id}: there's no {expected['package']}; pack it")
         elif sha256(HERE / expected["package"]) != listing["sha256"]:
             wrong.append(f"{id}: {expected['package']} doesn't hash to its sha256; pack it again")
+        author = listing.get("author")
+        if author is not None and author != short_name(author):
+            wrong.append(f"{id}: its author should be {short_name(author)!r}, not a full name")
+        if not isinstance(listing.get("verified", False), bool):
+            wrong.append(f"{id}: verified is true or false")
         icon = listing.get("icon")
         if icon is not None:
             if icon != expected["icon"]:

@@ -3,7 +3,7 @@ name = "markdown-lists"
 version = "1.0.0"
 edition = "2024"
 description = "Continues lists as you press Enter in Markdown: bullets, numbers and to-do boxes"
-authors = ["Peter Deverdžić"]
+authors = ["Peter D."]
 publish = false
 
 # What OpenEdit shows it as.
