@@ -1,0 +1,26 @@
+[package]
+name = "emacs-keys"
+version = "1.0.0"
+edition = "2024"
+description = "Emacs’s Control and Option keys for moving and deleting, as every Mac text field has them"
+authors = ["Peter Deverdžić"]
+publish = false
+
+# What OpenEdit shows it as.
+[package.metadata.openedit]
+name = "Emacs Keys"
+
+[dependencies]
+# OpenEdit's library for extensions, from its repository checked out beside
+# this one.
+openedit-std = { path = "../../../../../../openedit/crates/openedit-std" }
+
+# Its own, not part of a workspace.
+[workspace]
+
+# Small: it's downloaded, and compiled once when installed.
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

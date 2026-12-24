@@ -1,0 +1,16 @@
+# The OpenEdit marketplace's catalog. OpenEdit reads this file from
+# https://raw.githubusercontent.com/peterhenryd/openedit-extensions/main/index.toml
+# and offers what it lists under Settings > Marketplace.
+#
+# Each extension is one [[extension]] table; see README.md.
+#
+# [[extension]]
+# id = "word-count"                    # installed as word-count.oext
+# name = "Word Count"
+# version = "1.0.0"
+# author = "Ada Lovelace"
+# description = "Counts words in the status bar as you type"
+# package = "packages/word-count.oext"   # beside this file, or a URL
+# sha256 = "…"                         # shasum -a 256 packages/word-count.oext
+# icon = "icons/word-count.png"        # optional
+# homepage = "https://example.com"     # optional

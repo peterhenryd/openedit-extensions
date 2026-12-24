@@ -1,0 +1,31 @@
+# Emacs's keys for moving and deleting, as every Mac text field has them.
+#
+# They're for macOS only: elsewhere Ctrl is the command key, and these
+# would take Ctrl+A, Ctrl+V and the others from Select All, Paste and the
+# rest.
+
+# ⌃K: to the end of the line, or at its end, the line break.
+[commands.delete-to-line-end]
+title = "Delete to End of Line"
+steps = [{ select = "line-end" }, "delete-right"]
+
+# Each moves the caret, and with Shift selects as it goes.
+[motions.macos]
+"ctrl+f" = "right"
+"ctrl+b" = "left"
+"ctrl+n" = "down"
+"ctrl+p" = "up"
+"ctrl+a" = "line-start"
+"ctrl+e" = "line-end"
+"alt+f" = "word-right"
+"alt+b" = "word-left"
+"ctrl+v" = "page-down"
+"alt+v" = "page-up"
+
+[keys.macos]
+"ctrl+d" = "delete-right"
+"ctrl+h" = "delete-left"
+"alt+d" = "delete-word-right"
+"ctrl+k" = "delete-to-line-end"
+"ctrl+g" = "single-caret"
+"ctrl+/" = "undo"
